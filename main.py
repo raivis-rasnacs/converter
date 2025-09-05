@@ -7,3 +7,9 @@ def convertCtoF():
     C = float(input("Ievadi C:"))
     F = (C * 9/5) + 32
     print(F)
+
+# convert kms to miles
+def convertKilometersToMiles():
+    kms = float(input("Ievadi attālumu:"))
+    miles = round(kms/1.6, 2)
+    print(f"Rezultāts ir {miles}")
